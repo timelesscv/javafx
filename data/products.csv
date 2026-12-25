@@ -1,0 +1,26 @@
+id,name,category,price,quantity
+1,Chair,Furniture,1000.00,30
+2,Table,Furniture,1000.00,23
+3,Bookshelf,Furniture,1000.00,16
+4,Desk,Furniture,1000.00,30
+5,Cabinet,Furniture,1000.00,30
+6,T-Shirt,Clothing,500.00,33
+7,Jeans,Clothing,500.00,40
+8,Jacket,Clothing,500.00,40
+9,Hoodie,Clothing,500.00,40
+10,Uniform,Clothing,500.00,40
+11,Headphones,Electronics,2450.00,18
+12,Keyboard,Electronics,2450.00,18
+13,Mouse,Electronics,2450.00,18
+14,Monitor,Electronics,2450.00,18
+15,USB Drive,Electronics,2450.00,18
+16,Bottled Water,Food & Beverages,200.00,70
+17,Rice,Food & Beverages,200.00,70
+18,Cooking Oil,Food & Beverages,200.00,70
+19,Coffee,Food & Beverages,200.00,70
+20,Biscuits,Food & Beverages,200.00,70
+21,Detergent,Cleaning & Sanitation,156.00,66
+22,Disinfectant,Cleaning & Sanitation,156.00,66
+23,Dish Soap,Cleaning & Sanitation,156.00,66
+24,Bleach,Cleaning & Sanitation,156.00,59
+25,Floor Cleaner,Cleaning & Sanitation,156.00,66
